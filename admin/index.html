@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rocket Crash Admin</title><link rel="stylesheet" href="./admin.css"></head>
+<body><main class="admin">
+<header><div><p>ROCKET CRASH / CONTROL CENTER</p><h1>Admin Dashboard</h1></div><span id="adminStatus">Checking access…</span></header>
+<section class="stats"><article><small>TOTAL PLAYERS</small><b id="totalUsers">—</b></article><article><small>VIRTUAL COINS</small><b id="totalCoins">—</b></article><article><small>REFERRALS</small><b id="totalReferrals">—</b></article></section>
+<section class="panel"><div class="panel-head"><h2>Player accounts</h2><button id="refreshButton">Refresh</button></div><div class="table-wrap"><table><thead><tr><th>Player</th><th>Telegram ID</th><th>Coins</th><th>Referrals</th><th>Joined</th></tr></thead><tbody id="usersTable"><tr><td colspan="5">Loading…</td></tr></tbody></table></div></section>
+<p class="foot">Admin access requires a verified Firebase custom claim. Never expose service-account keys in this folder.</p></main><script type="module" src="./admin.js"></script></body></html>

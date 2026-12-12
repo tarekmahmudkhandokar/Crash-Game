@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <title>Rocket Crash</title>
+
+  <!-- Telegram Mini App SDK: must load before app scripts -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <div id="loading-screen">
+    <div class="loader-rocket">🚀</div>
+    <p>Connecting to Telegram...</p>
+    <div class="loading-bar"><span></span></div>
+  </div>
+
+  <main id="app" hidden>
+    <header class="top-header">
+      <div class="user-info">
+        <img id="user-photo" src="/assets/avatar.svg" alt="Profile">
+        <div>
+          <strong id="user-name">Loading user...</strong>
+          <small id="user-id">Telegram ID: --</small>
+        </div>
+      </div>
+      <button id="close-app" type="button" aria-label="Close app">✕</button>
+    </header>
+
+    <section class="balance-card">
+      <small>VIRTUAL COINS</small>
+      <h2 id="coin-balance">0</h2>
+    </section>
+
+    <section id="home-page" class="page">
+      <h2>🚀 Rocket Crash</h2>
+      <p>Virtual arcade game — no deposits or cash withdrawals.</p>
+      <button id="play-button" type="button">Play Game</button>
+    </section>
+
+    <section id="profile-page" class="page" hidden>
+      <h2>My Profile</h2>
+      <p>Name: <span id="profile-name">--</span></p>
+      <p>Username: <span id="profile-username">--</span></p>
+      <p>Telegram ID: <span id="profile-id">--</span></p>
+    </section>
+
+    <nav class="bottom-nav">
+      <button data-page="home-page" type="button">Home</button>
+      <button data-page="profile-page" type="button">Profile</button>
+    </nav>
+  </main>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

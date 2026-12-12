@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  --app-bg: var(--tg-theme-bg-color, #101827);
+  --app-text: var(--tg-theme-text-color, #ffffff);
+  --app-hint: var(--tg-theme-hint-color, #aab4c5);
+  --app-button: var(--tg-theme-button-color, #2388e8);
+  --app-button-text: var(--tg-theme-button-text-color, #ffffff);
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  padding-bottom: calc(85px + env(safe-area-inset-bottom));
+  background: var(--app-bg);
+  color: var(--app-text);
+  font-family: Arial, sans-serif;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  background: var(--app-button);
+  color: var(--app-button-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.top-header,
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.user-info {
+  justify-content: flex-start;
+}
+
+#user-photo {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #263449;
+}
+
+.user-info small,
+.balance-card small {
+  display: block;
+  color: var(--app-hint);
+  margin-top: 4px;
+}
+
+.balance-card {
+  margin: 22px 0;
+  padding: 22px;
+  text-align: center;
+  border-radius: 18px;
+  background: #1c2a3d;
+}
+
+.balance-card h2 {
+  margin: 8px 0 0;
+  font-size: 30px;
+  color: #63e6a5;
+}
+
+.page {
+  padding: 18px;
+  border-radius: 16px;
+  background: #1c2a3d;
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: var(--app-bg);
+  border-top: 1px solid #344256;
+}
+
+#loading-screen {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--app-text);
+}
+
+.loader-rocket {
+  font-size: 48px;
+  animation: rocket-float 1s ease-in-out infinite alternate;
+}
+
+.loading-bar {
+  width: 180px;
+  height: 5px;
+  border-radius: 8px;
+  background: #344256;
+  overflow: hidden;
+}
+
+.loading-bar span {
+  display: block;
+  height: 100%;
+  width: 40%;
+  background: #63e6a5;
+  animation: loading 1.2s linear infinite;
+}
+
+@keyframes rocket-float {
+  to { transform: translateY(-10px); }
+}
+
+@keyframes loading {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(260%); }
+}
